@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Game Zone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <section>
+        <a href="index.html">
+    <div class="logo">Game Zone</div>
+    </a>
+    </section>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-tile">Gry</a></li>
+            <li><a href="rejestracja.html" class="nav-tile">Rejestracja</a></li>
+            <li><a href="zaloguj.html" class="nav-tile">Zaloguj</a></li>
+            <li><a href="kontakt.html" class="nav-tile active">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="form-page">
+    <div class="form-container">
+        <h2>Kontakt</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Twoje imię" required>
+            <input type="email" placeholder="Twój email" required>
+            <textarea placeholder="Twoja wiadomość" rows="5" required></textarea>
+            <button type="submit">Wyślij wiadomość</button>
+        </form>
+        <p id="successMessage" style="display:none; margin-top:15px; color:#00ffff;">
+            Wiadomość została wysłana!
+        </p>
+    </div>
+</main>
+
+<footer>
+    <p>Aleks Talar Design 2026</p>
+</footer>
+
+<script>
+const form = document.getElementById("contactForm");
+const message = document.getElementById("successMessage");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    message.style.display = "block";
+    form.reset();
+});
+</script>
+
+</body>
+</html>
